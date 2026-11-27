@@ -1145,36 +1145,10 @@
   "companionPanelHer": "Her",
   "companionPanelTalk": "Conversation",
   "companionPanelMore": "More",
-  "companionDrawerHere": "Always here",
-  "companionDrawerRoom": "Companion room",
   "companionTabRoom": "Room",
   "companionTabMemory": "Memories",
   "companionTabTasks": "Errands",
   "companionTabHer": "Her",
-  "companionDrawerReminderToday": "Reminder at {time}",
-  "@companionDrawerReminderToday": {
-    "placeholders": {
-      "time": {
-        "type": "String"
-      }
-    }
-  },
-  "companionDrawerReminderTomorrow": "Tomorrow {time}",
-  "@companionDrawerReminderTomorrow": {
-    "placeholders": {
-      "time": {
-        "type": "String"
-      }
-    }
-  },
-  "companionDrawerReminderLater": "Reminder {date}",
-  "@companionDrawerReminderLater": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
   "companionRawEraseAsk": "Erase the original words too — “{quote}”? It can't be undone.",
   "@companionRawEraseAsk": {
     "placeholders": {

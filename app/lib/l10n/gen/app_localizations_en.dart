@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -7866,12 +7865,6 @@ class L10nEn extends L10n {
   String get companionPanelMore => 'More';
 
   @override
-  String get companionDrawerHere => 'Always here';
-
-  @override
-  String get companionDrawerRoom => 'Companion room';
-
-  @override
   String get companionTabRoom => 'Room';
 
   @override
@@ -7882,21 +7875,6 @@ class L10nEn extends L10n {
 
   @override
   String get companionTabHer => 'Her';
-
-  @override
-  String companionDrawerReminderToday(String time) {
-    return 'Reminder at $time';
-  }
-
-  @override
-  String companionDrawerReminderTomorrow(String time) {
-    return 'Tomorrow $time';
-  }
-
-  @override
-  String companionDrawerReminderLater(String date) {
-    return 'Reminder $date';
-  }
 
   @override
   String companionRawEraseAsk(String quote) {

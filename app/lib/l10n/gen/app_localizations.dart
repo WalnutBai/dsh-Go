@@ -13752,18 +13752,6 @@ abstract class L10n {
   /// **'更多'**
   String get companionPanelMore;
 
-  /// No description provided for @companionDrawerHere.
-  ///
-  /// In zh, this message translates to:
-  /// **'她一直在'**
-  String get companionDrawerHere;
-
-  /// No description provided for @companionDrawerRoom.
-  ///
-  /// In zh, this message translates to:
-  /// **'伙伴小屋'**
-  String get companionDrawerRoom;
-
   /// No description provided for @companionTabRoom.
   ///
   /// In zh, this message translates to:
@@ -13787,24 +13775,6 @@ abstract class L10n {
   /// In zh, this message translates to:
   /// **'她'**
   String get companionTabHer;
-
-  /// No description provided for @companionDrawerReminderToday.
-  ///
-  /// In zh, this message translates to:
-  /// **'{time} 提醒你'**
-  String companionDrawerReminderToday(String time);
-
-  /// No description provided for @companionDrawerReminderTomorrow.
-  ///
-  /// In zh, this message translates to:
-  /// **'明天 {time}'**
-  String companionDrawerReminderTomorrow(String time);
-
-  /// No description provided for @companionDrawerReminderLater.
-  ///
-  /// In zh, this message translates to:
-  /// **'{date} 提醒你'**
-  String companionDrawerReminderLater(String date);
 
   /// No description provided for @companionRawEraseAsk.
   ///
